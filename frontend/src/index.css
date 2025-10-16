@@ -1,6 +1,13 @@
 @import 'tailwindcss';
 
+.text-color {
+  color: #92EC00;
+}
+
+.active__color:hover {
+  background-color: #FFD900;
+}
 
 body {
-  background-color: gray;
+  background-color: #7C07A9;
 }
